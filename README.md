@@ -8,13 +8,13 @@ The observer contains 2,991,918 parameters, does not act in the environment and 
 
 ## Distributions
 
-The following original archives are intended for this repository's private review:
+The following original archives are available for this repository's private review:
 
-- `DECODER_V1_STANDALONE.zip` — trained observer, inference code, input schema and verification fixtures.
-- `DECODER_V1_RESEARCH_LAB.zip` — companion simulator laboratory and trained policies.
-- `DECODER_V1_SCIENTIFIC_DOSSIER.zip` — scientific report, results and statistical recomputation.
+- [DECODER_V1_STANDALONE.zip](DECODER_V1_STANDALONE.zip) — trained observer, inference code, input schema and verification fixtures.
+- [DECODER_V1_RESEARCH_LAB.zip](DECODER_V1_RESEARCH_LAB.zip) — companion simulator laboratory and trained policies.
+- [DECODER_V1_SCIENTIFIC_DOSSIER.zip](DECODER_V1_SCIENTIFIC_DOSSIER.zip) — scientific report, results and statistical recomputation.
 
-The archives must be uploaded separately; this README is not a substitute for the working distributions.
+All three uploaded archives match the original Git blob identifiers and sizes. Verify downloads against [DECODER_V1_SHA256.txt](DECODER_V1_SHA256.txt). See also the [distribution inventory](DECODER_V1_CONTENTS_BG.md).
 
 ## Run locally
 
