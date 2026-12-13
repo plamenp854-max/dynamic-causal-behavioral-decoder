@@ -30,7 +30,7 @@ The standalone package was previously executed with its frozen CPU weights and r
 - [x] Upload licensed archive copies and verify against the new manifest
 - [x] Scoped content comparison and dependency notices checked; this is not a comprehensive third-party rights, confidentiality or security audit
 - [x] Public distribution authorized by project lead
-- [ ] Owner to change repository visibility to Public
+- [x] Repository visibility confirmed Public on 13 December 2026
 - [ ] Hugging Face model repository and Zenodo deposit, after approval
 
 Licensing authorized; package verification completed before changing repository visibility. No DOI or external deposit yet. The live MPE2 laboratory was not independently run in the reviewing environment.
