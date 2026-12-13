@@ -1,6 +1,6 @@
 # Dynamic Causal-Behavioral Decoder (DCBD V1)
 
-**Private preparation repository · Research prototype · Frozen Campaign 11 · CPU**
+**V1 research release · Research prototype · Frozen Campaign 11 · CPU**
 
 A passive neural observer for two communicating MPE2 agents. The observer forecasts both participants’ actions, changes in behavior, team distance and speed events. The companion lab tests how denying access to shared records changes the outcome.
 
@@ -8,13 +8,13 @@ The observer contains 2,991,918 parameters, does not act in the environment and 
 
 ## Distributions
 
-The following original archives are available for this repository's private review:
+Download the following licensed V1 distributions:
 
-- [DECODER_V1_STANDALONE.zip](DECODER_V1_STANDALONE.zip) — trained observer, inference code, input schema and verification fixtures.
-- [DECODER_V1_RESEARCH_LAB.zip](DECODER_V1_RESEARCH_LAB.zip) — companion simulator laboratory and trained policies.
-- [DECODER_V1_SCIENTIFIC_DOSSIER.zip](DECODER_V1_SCIENTIFIC_DOSSIER.zip) — scientific report, results and statistical recomputation.
+- [DECODER_V1_STANDALONE_LICENSED.zip](DECODER_V1_STANDALONE_LICENSED.zip) — trained observer, inference code, input schema and verification fixtures.
+- [DECODER_V1_RESEARCH_LAB_LICENSED.zip](DECODER_V1_RESEARCH_LAB_LICENSED.zip) — companion simulator laboratory and trained policies.
+- [DECODER_V1_SCIENTIFIC_DOSSIER_LICENSED.zip](DECODER_V1_SCIENTIFIC_DOSSIER_LICENSED.zip) — scientific report, results and statistical recomputation.
 
-All three uploaded archives match the original Git blob identifiers and sizes. Verify downloads against [DECODER_V1_SHA256.txt](DECODER_V1_SHA256.txt). See also the [distribution inventory](DECODER_V1_CONTENTS_BG.md).
+All three licensed archives match the locally verified release copies by Git blob identifier and byte size. Verify downloads against [DECODER_V1_LICENSED_SHA256.txt](DECODER_V1_LICENSED_SHA256.txt). Internal archive manifests also pass. The original, non-LICENSED ZIPs remain historical preparation copies with superseded rights notices; prefer the licensed distributions. The [original inventory](DECODER_V1_CONTENTS_BG.md) and [original checksums](DECODER_V1_SHA256.txt) refer to those preparation copies.
 
 ## Run locally
 
@@ -61,4 +61,4 @@ Plamen Petkov — independent research project, Bulgaria. Research direction and
 
 ## Release status
 
-Public distribution and commercial reuse authorized by Plamen Petkov on 13 December 2026. Original code and weights: Apache-2.0. Original scientific materials and data: CC BY 4.0. See [LICENSE.md](LICENSE.md) and [NOTICE.md](NOTICE.md). Third-party rights and the separate DARREN project are excluded. The repository is still private while licensed distribution copies are being uploaded and checked. No DOI has been assigned. The original ZIPs are preserved preparation copies; the current license notice supersedes their earlier pending-rights language.
+Public distribution and commercial reuse authorized by Plamen Petkov on 13 December 2026. Original code and weights: Apache-2.0. Original scientific materials and data: CC BY 4.0. See [LICENSE.md](LICENSE.md) and [NOTICE.md](NOTICE.md). Third-party rights and the separate DARREN project are excluded. The licensed distribution copies have been uploaded and verified. Repository visibility is managed by the owner. No DOI has been assigned. The original ZIPs are preserved preparation copies; the current license notice supersedes their earlier pending-rights language.
