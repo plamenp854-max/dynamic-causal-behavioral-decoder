@@ -51,6 +51,14 @@ Treat forecasts as research measurements. The speed threshold belongs to an abst
 
 Plamen Petkov — independent research project, Bulgaria. Research direction and concept by the project lead; AI-assisted mathematical discussion, programming and documentation with ChatGPT and Codex. The results are not an OpenAI publication or endorsement.
 
+## Research metadata and release preparation
+
+- [Research abstract](docs/ABSTRACT_EN.md)
+- [Model card](docs/MODEL_CARD.md)
+- [Citation metadata](CITATION.cff)
+- [Proposed license scope and release review](docs/RELEASE_REVIEW.md)
+- [Draft Zenodo metadata](docs/ZENODO_METADATA_DRAFT.json)
+
 ## Release status
 
 Private draft for review. Rights-holder approval, attribution, project licenses for code and weights, permanent identifiers and citation metadata remain pending. No license grant is made by this draft. No DARREN materials are intended for publication. Do not make this repository public until rights and contents have been reviewed.

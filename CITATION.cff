@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Provisional citation metadata for the private DCBD V1 research prototype. Confirm authorship before public release."
+title: "Dynamic Causal-Behavioral Decoder (DCBD V1)"
+type: software
+authors:
+  - family-names: Petkov
+    given-names: Plamen
+    affiliation: Independent researcher, Bulgaria
+version: "1.0"
+repository-code: "https://github.com/plamenp854-max/dynamic-causal-behavioral-decoder"
+abstract: "A passive neural observer for controlled studies of communication, shared information and behavior in two-agent MPE2 environments. Frozen Campaign 11 research prototype; general causal competence and joint functional acceptance have not been established."
+keywords:
+  - multi-agent systems
+  - causal-behavioral analysis
+  - behavior prediction
+  - information access
+  - human oversight
+  - MPE2
