@@ -1,5 +1,6 @@
 ---
 library_name: pytorch
+license: apache-2.0
 tags:
 - multi-agent
 - time-series
@@ -49,10 +50,10 @@ The decoder used matched simulator families from 24 training and six validation 
 
 The bootstrap resamples policy pairs. Amounts are reductions in mean loss. They do not measure a percentage of correct predictions. The reported uncertainty has limited population support and no claim of external calibration. Current tests cannot separate all sources of information. The hidden mixture can regress strongly on other plan distributions.
 
-## Attribution (provisional)
+## Attribution
 
 Plamen Petkov — independent researcher. AI-assisted implementation and documentation with ChatGPT and Codex.
 
 ## Distribution
 
-Prepared for private technical review. Proposed license for original authorized code and weights: Apache-2.0. No project license is granted yet. External packages retain their own licenses. See RELEASE_REVIEW.md for the release conditions.
+Public distribution and commercial reuse authorized. The original authorized code and weights are licensed Apache-2.0; original scientific documentation and research data are licensed CC BY 4.0. External packages retain their own licenses. See ../LICENSE.md. No hosted endpoint or Hugging Face model repository is yet available.

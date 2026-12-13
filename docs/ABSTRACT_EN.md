@@ -6,4 +6,4 @@ Across 16 held-out policy pairs, the observer reduced pooled board-effect mean s
 
 Fourteen of twenty required comparisons passed. Immediate communication contrasts, reaction forecasting, probability scores and historical reaction intensity remained limitations. These results support bounded transfer within a controlled simulator and motivate explicit reporting of the observer's information set. They do not establish general causal competence.
 
-Provisional attribution: Plamen Petkov, independent researcher, Bulgaria. AI-assisted implementation and documentation with ChatGPT and Codex. Private review copy; not peer reviewed.
+Attribution: Plamen Petkov, independent researcher, Bulgaria. AI-assisted implementation and documentation with ChatGPT and Codex. Research prototype; not peer reviewed.

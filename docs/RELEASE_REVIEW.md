@@ -1,8 +1,8 @@
 # DCBD V1 — private release review
 
-## Proposed licensing scope (not a license grant)
+## Authorized licensing scope
 
-| Material | Proposed license |
+| Material | License |
 |---|---|
 | Original decoder and laboratory source code, verification and statistical scripts | Apache-2.0 |
 | Original learned decoder and laboratory policy weights | Apache-2.0, to the extent applicable rights are held |
@@ -11,7 +11,7 @@
 
 Official texts: https://www.apache.org/licenses/LICENSE-2.0.txt and https://creativecommons.org/licenses/by/4.0/legalcode.en.
 
-Both proposed licenses permit commercial use and modification subject to their terms. They do not grant rights in third-party material or the separate DARREN project. This private proposal does not activate either license, amend any archive RIGHTS.md, establish ownership, or authorize public release. The rights holder must confirm the authority to distribute all inherited decoder code, parameters, agent policies and records and approve commercial reuse. The original archives explicitly record that rights remain pending.
+Plamen Petkov confirmed authorization on 13 December 2026, including commercial reuse. See ../LICENSE.md for the grant and its scope. The original ZIPs retain their historical notices; the licensed copies have been prepared separately, changing only licensing documentation and integrity manifests. The license does not grant rights to any third-party material or the separate DARREN project.
 
 ## Technical review
 
@@ -25,10 +25,12 @@ The standalone package was previously executed with its frozen CPU weights and r
 - [x] Three original archives and checksum manifest
 - [x] Standalone verification and recorded statistical recomputation
 - [x] Draft abstract, model card and citation metadata
-- [ ] Explicit confirmation of authority to license all included original and inherited material and permit commercial reuse
-- [ ] Final attribution and license notices, including updated rights documents in release copies and recalculated checksums
+- [x] Rights-holder confirmation of authority and commercial reuse
+- [x] Final attribution and license notices; licensed archive copies prepared and new SHA-256 checksums verified locally
+- [ ] Upload licensed archive copies and verify against the new manifest
 - [ ] Final content and dependency review, preserving upstream attribution
-- [ ] Explicit decision to change visibility to Public
+- [x] Public distribution authorized by project lead
+- [ ] Change repository visibility to Public after final package verification
 - [ ] Hugging Face model repository and Zenodo deposit, after approval
 
-No public license or DOI has been issued. Do not release private evaluation archives as if their rights notices were final.
+Licensing authorized; repository remains private. No DOI or external deposit yet. The live MPE2 laboratory was not independently run in the reviewing environment.

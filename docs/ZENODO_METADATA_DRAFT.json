@@ -1,15 +1,8 @@
 {
-  "status": "DRAFT ONLY — not deposited; no license granted",
+  "status": "Authorized metadata draft — not deposited",
   "title": "Dynamic Causal-Behavioral Decoder V1: Predicting the effect of losing shared information in a two-agent environment",
   "version": "1.0",
   "resource_type_proposed": "Software",
-  "creators_proposed": [
-    {
-      "given_name": "Plamen",
-      "family_name": "Petkov",
-      "affiliation": "Independent researcher, Bulgaria"
-    }
-  ],
   "description": "A passive neural observer with 2,991,918 parameters for controlled studies of communication, shared information and behavior in two-agent MPE2 environments. On 16 held-out policy pairs, hidden-schedule board-effect MSE decreased by 4.16% versus the strongest applicable neural control (95% interval: 2.91% to 5.30%). Fourteen of 20 comparisons passed. General causal competence and joint functional acceptance have not been established.",
   "keywords": [
     "multi-agent systems",
@@ -20,12 +13,19 @@
     "human oversight",
     "MPE2"
   ],
-  "license_proposal": {
+  "repository": "https://github.com/plamenp854-max/dynamic-causal-behavioral-decoder",
+  "DOI": null,
+  "creators": [
+    {
+      "given_name": "Plamen",
+      "family_name": "Petkov",
+      "affiliation": "Independent researcher, Bulgaria"
+    }
+  ],
+  "licenses": {
     "code": "Apache-2.0",
     "weights": "Apache-2.0",
     "report": "CC-BY-4.0",
     "original_experimental_data": "CC-BY-4.0"
-  },
-  "repository": "https://github.com/plamenp854-max/dynamic-causal-behavioral-decoder",
-  "DOI": null
+  }
 }

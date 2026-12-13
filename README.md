@@ -47,7 +47,7 @@ In 16 held-out pairs, board-effect MSE with an unknown future goal schedule fell
 
 Treat forecasts as research measurements. The speed threshold belongs to an abstract simulator. No security, enforcement or high-stakes deployment has been validated. Verify outer archive digests and internal SHA256SUMS.txt. Prospective transfer requires new held-out pairs.
 
-## Attribution (proposed)
+## Attribution
 
 Plamen Petkov — independent research project, Bulgaria. Research direction and concept by the project lead; AI-assisted mathematical discussion, programming and documentation with ChatGPT and Codex. The results are not an OpenAI publication or endorsement.
 
@@ -56,9 +56,9 @@ Plamen Petkov — independent research project, Bulgaria. Research direction and
 - [Research abstract](docs/ABSTRACT_EN.md)
 - [Model card](docs/MODEL_CARD.md)
 - [Citation metadata](CITATION.cff)
-- [Proposed license scope and release review](docs/RELEASE_REVIEW.md)
+- [License scope](LICENSE.md) and [release review](docs/RELEASE_REVIEW.md)
 - [Draft Zenodo metadata](docs/ZENODO_METADATA_DRAFT.json)
 
 ## Release status
 
-Private draft for review. Rights-holder approval, attribution, project licenses for code and weights, permanent identifiers and citation metadata remain pending. No license grant is made by this draft. No DARREN materials are intended for publication. Do not make this repository public until rights and contents have been reviewed.
+Public distribution and commercial reuse authorized by Plamen Petkov on 13 December 2026. Original code and weights: Apache-2.0. Original scientific materials and data: CC BY 4.0. See [LICENSE.md](LICENSE.md) and [NOTICE.md](NOTICE.md). Third-party rights and the separate DARREN project are excluded. The repository is still private while licensed distribution copies are being uploaded and checked. No DOI has been assigned. The original ZIPs are preserved preparation copies; the current license notice supersedes their earlier pending-rights language.

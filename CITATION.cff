@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Provisional citation metadata for the private DCBD V1 research prototype. Confirm authorship before public release."
+message: "If you use DCBD V1 in research, please cite this software."
 title: "Dynamic Causal-Behavioral Decoder (DCBD V1)"
 type: software
 authors:
